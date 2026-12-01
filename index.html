@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="33r">
 <script src="./support.js"></script>
 </head>
 <body>
@@ -15,6 +16,15 @@
   a:hover { color: #FF4D2E; }
   .btn-primary { color: #FF8A4D !important; border-color: rgba(255,122,51,.55) !important; }
   .btn-primary:hover { color: #FFA366 !important; border-color: #FF7A33 !important; }
+  :root { --by33r-color: #FF7A33; }
+  .by33r{--n:var(--by33r-color,currentColor);display:inline-flex;gap:.45em;align-items:baseline;font:500 11px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.08em;text-transform:lowercase;color:inherit;text-decoration:none}
+  .by33r span{opacity:.62;transition:opacity .2s}
+  .by33r b{font-weight:800;font-size:1.3em;letter-spacing:.05em;color:transparent;-webkit-text-stroke:.7px var(--n);text-shadow:0 0 3px var(--n),0 0 8px var(--n),0 0 16px var(--n);animation:by33r-glow 3.2s ease-in-out infinite}
+  @supports not (-webkit-text-stroke:1px #000){.by33r b{color:var(--n)}}
+  .by33r:hover span,.by33r:focus-visible span{opacity:1}
+  .by33r:focus-visible{outline:2px solid var(--n);outline-offset:4px;border-radius:3px}
+  @keyframes by33r-glow{0%,100%{text-shadow:0 0 3px var(--n),0 0 8px var(--n),0 0 16px var(--n)}50%{text-shadow:0 0 4px var(--n),0 0 11px var(--n),0 0 22px var(--n)}}
+  @media (prefers-reduced-motion:reduce){.by33r b{animation:none}}
   @keyframes djGrain { 0%,100% { opacity: .5 } 50% { opacity: .85 } }
   @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 </style>
@@ -268,6 +278,9 @@
         <img src="dj/solo-music-logo.png" alt="Solo Music" loading="lazy" style="width: 150px; height: auto; display: block; opacity: .85">
       </div>
     </div>
+    <div style="max-width: 1180px; margin: var(--space-8) auto 0; display: flex; justify-content: flex-start; color: var(--color-neutral-400)">
+      <a class="by33r" href="https://33rec.github.io/?utm_source=juan-solo&amp;utm_medium=powered_by&amp;utm_campaign=credit" target="_blank" rel="noopener" referrerpolicy="origin" title="Sitio y sistema hechos por 33r" aria-label="powered by 33r, sitio hecho por 33r" onClick="{{ by33rClick }}"><span>powered by</span> <b>33r</b></a>
+    </div>
   </footer>
 
   <div style="position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; display: flex; gap: var(--space-4); align-items: center; justify-content: space-between; padding: var(--space-3) var(--space-6); background: color-mix(in srgb, var(--color-bg) 93%, transparent); backdrop-filter: blur(12px); border-top: 1px solid var(--color-neutral-800)">
@@ -280,11 +293,13 @@
   </template>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props="{&quot;whatsapp&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;593995137063&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contacto&quot;},&quot;instagram&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;juansolo___99&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contacto&quot;},&quot;mixLink&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;https://youtube.com/@solomusic25&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contacto&quot;},&quot;mensajeWhatsapp&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Hola Juan Solo, vi tu press kit. Quiero cotizar una fecha. Ciudad:  · Fecha:  · Tipo de evento: &quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contacto&quot;},&quot;packLink&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Booking&quot;},&quot;condiciones&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Sets de 2 a 5 horas · Disponible en todo Ecuador · Reserva con 2 semanas de anticipación&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Booking&quot;}}">
+<script type="text/x-dc" data-dc-script data-props="{&quot;whatsapp&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;593988812436&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contacto&quot;},&quot;instagram&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;juansolo___99&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contacto&quot;},&quot;mixLink&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;https://youtube.com/@solomusic25&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contacto&quot;},&quot;mensajeWhatsapp&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Hola Juan Solo, vi tu press kit. Quiero cotizar una fecha. Ciudad:  · Fecha:  · Tipo de evento: &quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contacto&quot;},&quot;packLink&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Booking&quot;},&quot;condiciones&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Sets de 2 a 5 horas · Disponible en todo Ecuador · Reserva con 2 semanas de anticipación&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Booking&quot;}}">
 class Component extends DCLogic {
   state = { copiado: false };
 
   bio = "Desde Ambato, Ecuador, Juan Solo construye sesiones donde el groove, la elegancia y la energía avanzan como una sola narrativa. Su sonido se mueve entre el house, deep house, tech house, progressive y melodic house, combinando ritmos envolventes, melodías hipnóticas y una selección musical pensada para conectar con cada espacio y transformar su atmósfera. Más que seguir una fórmula, Juan Solo interpreta el momento: puede conducir una pista con energía o crear un ambiente sofisticado y profundo, manteniendo siempre una identidad reconocible detrás de cada transición.\n\nComo fundador de Solo Music, desarrolla una propuesta basada en la curaduría, la experiencia y una visión clara de la música electrónica: crear momentos que permanezcan incluso después de que termine la última canción.\n\nFeel the music. Live the moment.";
+
+  by33rClick = () => { if (window.gtag) window.gtag('event', 'powered_by_click', { client: 'juan-solo' }); };
 
   track = (e) => {
     const origen = e.currentTarget.getAttribute("data-cta") || "cta";
@@ -303,11 +318,12 @@ class Component extends DCLogic {
   };
 
   renderVals() {
-    const numero = (this.props.whatsapp ?? "593995137063").replace(/[^0-9]/g, "");
+    const numero = (this.props.whatsapp ?? "593988812436").replace(/[^0-9]/g, "");
     const mensaje = encodeURIComponent(
       this.props.mensajeWhatsapp ?? "Hola Juan Solo, vi tu press kit. Quiero cotizar una fecha. Ciudad:  · Fecha:  · Tipo de evento: "
     );
     return {
+      by33rClick: this.by33rClick,
       waLink: "https://wa.me/" + numero + "?text=" + mensaje,
       mixLink: this.props.mixLink ?? "https://youtube.com/@solomusic25",
       igUser: (this.props.instagram ?? "juansolo___99").replace(/^@/, "").trim(),
